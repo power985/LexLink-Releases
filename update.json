@@ -1,10 +1,10 @@
 {
   "applicationId": "app.lexlink.offline",
-  "versionCode": 30100,
-  "versionName": "3.1.0",
+  "versionCode": 30101,
+  "versionName": "3.1.1",
   "releaseDate": "2027-01-01",
-  "apkFileName": "LexLink-v3.1.0.apk",
+  "apkFileName": "LexLink-v3.1.1.apk",
   "size": 21737082,
-  "sha256": "41fa019638868bd49812acc9ad9c977599bbbeeba197636a7a0c3ec7dff53027",
-  "releaseNotes": "- 新增搜索与翻译历史、译文缓存和重新翻译。\n- 联想页取消默认 adapt，新增最近联想和随机探索。\n- 重新设计「我的」，增加学习热力图、词库掌握进度和 7 天、30 天趋势。\n- 优化小屏、大字体、深色模式和输入布局，减少重复翻译请求。"
+  "sha256": "e428ba1b7ffc3a76b009c4181c9eb45ac595c691b092fea3e96265f9ac389313",
+  "releaseNotes": "- 最近联想改用与首页翻译历史一致的列表。点输入框查看最近 6 个单词及释义，可收起、逐条删除或确认后清空联想历史。"
 }
